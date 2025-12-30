@@ -1,0 +1,8 @@
+// Base Sepolia
+export const USDC_BASE_ADDRESS = '0xF6f2377B59c2c316537a64F5c366DE38f3FB0796' as const;
+export const IDRX_BASE_ADDRESS = '0xa42b876F75d955De6D721dc15f61f2e533FC0855' as const;
+export const VAULT_BASE_ADDRESS = '0x613148C5e1A27c99B28Cb01A5954C5dD3b2c9abf' as const;
+
+// Mantle Sepolia
+export const USDC_MANTLE_ADDRESS = '0xe6a2802837da44F880f52c1681b6740db208755C' as const;
+export const LINK_MANTLE_ADDRESS = '0x22bdEdEa0beBdD7CfFC95bA53826E55afFE9DE04' as const;
